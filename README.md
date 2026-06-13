@@ -15,4 +15,10 @@ Pour créer un nouveau script basé sur ce template, utilisez :
 git clone https://github.com/sodevvv/fivem-react-template.git so_ui
 cd so_ui
 code .
+```
 
+### 2. Lancer le template
+```bash
+cd so_ui
+npm run dev
+```
