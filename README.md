@@ -17,7 +17,13 @@ cd so_ui
 code .
 ```
 
-### 2. Lancer le template
+### 2.Installer les dependance
+```bash
+cd so_ui
+npm i 
+```
+
+### 3.Lancer le template
 ```bash
 cd so_ui
 npm run dev
